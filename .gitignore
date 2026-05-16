@@ -1,0 +1,10 @@
+credentials/
+*.json
+!credentials/.gitkeep
+token.pickle
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
